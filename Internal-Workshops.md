@@ -10,7 +10,7 @@
 
 **Feedback and Future Ideas:** https://docs.google.com/document/d/1P6mLR7UrG4T_GA1NoJU93IJbJgZXitVps0vzY_Pn1GA
 
-### Next Workshop - [Insert Codename]
+### February/March 2017 - Commodus
 
 **Coverage:** Build a Python development workflow (learn more about code auto-reloading and managing multiple services)
 
