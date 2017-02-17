@@ -12,9 +12,19 @@
 
 ### February 2017 - Commodus
 
-**Coverage:** Build a Python development workflow (learn more about code auto-reloading and managing multiple services)
+**Coverage:** Build a Python development workflow (learn more about code auto-reloading and volumes)
 
 **Location:** London, wiht Poland and SF remote
+
+**Chapters:** 3
+
+**Slides:** https://docs.google.com/presentation/d/1ffYteSJq9KK6BHRtwsvFtCSEEE3QiLB-RMRtmE76sVc/edit
+
+### March 2017 - [Enter codename]
+
+**Coverage:** Develop our Python application into a multi-service stack (we will learn why we use docker-compose)
+
+**Location:** London, with Poland and SF remote
 
 **Chapters:** 3
 
