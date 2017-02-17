@@ -20,7 +20,7 @@
 
 **Slides:** https://docs.google.com/presentation/d/1ffYteSJq9KK6BHRtwsvFtCSEEE3QiLB-RMRtmE76sVc/edit
 
-### March 2017 - [Enter codename]
+### (Coming soon) March 2017 - [Enter codename]
 
 **Coverage:** Develop our Python application into a multi-service stack (we will learn why we use docker-compose)
 
